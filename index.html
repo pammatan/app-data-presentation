@@ -60,7 +60,7 @@
             <div class="preview-body">
               <span class="preview-n">01</span>
               <strong>โปรแกรมประยุกต์ชนิดกระจาย</strong>
-              <p>แบ่งงานทำงานร่วมกันบนหลายเครื่อง</p>
+              <p>ระบบแบบกระจาย แบ่งงานระหว่างมือถือกับเซิร์ฟเวอร์ เช่น Instagram</p>
             </div>
           </button>
 
@@ -69,7 +69,7 @@
             <div class="preview-body">
               <span class="preview-n">02</span>
               <strong>โปรแกรมตัวกลางเชื่อมต่อ</strong>
-              <p>เป็นตัวกลาง/สะพานเชื่อมให้ระบบต่างกันคุยกันได้</p>
+              <p>API เป็นสะพานให้โปรแกรมต่าง ๆ ติดต่อและทำงานร่วมกัน</p>
             </div>
           </button>
 
@@ -78,7 +78,7 @@
             <div class="preview-body">
               <span class="preview-n">03</span>
               <strong>การจัดการข้อมูลบนอุปกรณ์เคลื่อนที่</strong>
-              <p>ดูแล เก็บ ซิงค์ และคุ้มครองข้อมูลบนมือถือ</p>
+              <p>เก็บ ซิงก์ เข้ารหัส และจัดระเบียบข้อมูลบนมือถือให้ปลอดภัย</p>
             </div>
           </button>
         </div>
@@ -91,7 +91,12 @@
         <article class="card card--intro tilt" data-tilt>
           <p class="eyebrow accent">01 · Distributed Application</p>
           <h2>โปรแกรมประยุกต์ชนิดกระจาย</h2>
-          <p class="define">โปรแกรมประยุกต์ที่ทำงานร่วมกันผ่านอุปกรณ์คอมพิวเตอร์หลายเครื่อง โดยแต่ละเครื่องอาจรับผิดชอบงานคนละส่วน และเชื่อมต่อกันผ่านเครือข่ายเพื่อแลกเปลี่ยนข้อมูลและทำงานร่วมกัน</p>
+          <p class="concept-label">แนวคิดที่ตรงกัน</p>
+          <div class="concepts">
+            <span class="chip">Distributed System</span>
+            <span class="chip">Client–Server</span>
+          </div>
+          <p class="define">โปรแกรมที่ทำงานร่วมกันผ่านอุปกรณ์หลายเครื่อง และแบ่งหน้าที่กัน แต่ละเครื่องรับผิดชอบคนละส่วน แล้วเชื่อมต่อผ่านเครือข่ายเพื่อแลกเปลี่ยนข้อมูล</p>
           <div class="meta-grid">
             <div>
               <h4>บทบาทหลัก</h4>
@@ -119,13 +124,19 @@
         </article>
 
         <article class="card card--examples tilt" data-tilt>
-          <h3>ตัวอย่างโปรแกรม</h3>
-          <ul class="ex">
-            <li>Google Docs</li>
-            <li>Facebook</li>
-            <li>ระบบธนาคารออนไลน์</li>
-            <li>ระบบซื้อขายสินค้าออนไลน์</li>
-          </ul>
+          <h3>การทำงาน · Instagram</h3>
+          <p class="scenario">ไม่ได้ทำงานอยู่บนมือถือเครื่องเดียว แต่แบ่งหน้าที่กัน จึงมีผู้ใช้หลายคนใช้งานร่วมกันได้แบบเรียลไทม์</p>
+          <div class="roles">
+            <div class="role">
+              <h4>Client · มือถือ</h4>
+              <p>แสดงผล รับการแตะหน้าจอ และอัปโหลดรูป</p>
+            </div>
+            <div class="role">
+              <h4>Server · เซิร์ฟเวอร์</h4>
+              <p>เก็บฐานข้อมูลรูปภาพ จัดการบัญชีผู้ใช้ ประมวลผลฟีด และส่งข้อมูลกลับไปยังอุปกรณ์ต่าง ๆ</p>
+            </div>
+          </div>
+          <p class="also">ตัวอย่างอื่น · Google Docs · Facebook · ระบบธนาคารออนไลน์ · ร้านค้าออนไลน์</p>
         </article>
       </div>
     </section>
@@ -136,7 +147,13 @@
         <article class="card card--intro tilt" data-tilt>
           <p class="eyebrow teal">02 · Middleware</p>
           <h2>โปรแกรมตัวกลางเชื่อมต่อ</h2>
-          <p class="define">โปรแกรมที่ทำหน้าที่เป็นตัวกลางหรือสะพานเชื่อมระหว่างโปรแกรม ระบบ หรืออุปกรณ์ต่าง ๆ เพื่อให้สามารถติดต่อสื่อสาร แลกเปลี่ยนข้อมูล และทำงานร่วมกันได้</p>
+          <p class="concept-label">แนวคิดที่ตรงกัน</p>
+          <div class="concepts">
+            <span class="chip">API</span>
+            <span class="chip">Middleware</span>
+            <span class="chip">โปรโตคอลการสื่อสาร</span>
+          </div>
+          <p class="define">เปรียบเสมือนล่ามหรือสะพานเชื่อม ให้โปรแกรม ระบบ หรืออุปกรณ์ที่ต่างกันติดต่อ สื่อสาร แลกเปลี่ยนข้อมูล และทำงานร่วมกันได้</p>
           <div class="meta-grid">
             <div>
               <h4>บทบาทหลัก</h4>
@@ -164,13 +181,13 @@
         </article>
 
         <article class="card card--examples tilt" data-tilt>
-          <h3>ตัวอย่างโปรแกรม</h3>
-          <ul class="ex">
-            <li>API Gateway</li>
-            <li>Web Server</li>
-            <li>Message Broker</li>
-            <li>Database Middleware</li>
+          <h3>การทำงาน · API</h3>
+          <p class="scenario">กำหนดกติกาและช่องทางรับ-ส่งคำสั่งหรือข้อมูลระหว่างซอฟต์แวร์ โดยไม่จำเป็นต้องรู้โค้ดภายในของอีกฝ่าย</p>
+          <ul class="flow">
+            <li><span>แอปสั่งอาหาร</span><b>เรียก</b><span>API แผนที่ เพื่อปักหมุดตำแหน่ง</span></li>
+            <li><span>แอป</span><b>เรียก</b><span>API ระบบชำระเงิน</span></li>
           </ul>
+          <p class="also">ตัวอย่างตัวกลาง · API Gateway · Web Server · Message Broker · Database Middleware</p>
         </article>
       </div>
     </section>
@@ -181,7 +198,12 @@
         <article class="card card--intro tilt" data-tilt>
           <p class="eyebrow">03 · Mobile Data Management</p>
           <h2>การจัดการข้อมูลในชุดอุปกรณ์เคลื่อนที่</h2>
-          <p class="define">การดูแลและจัดการข้อมูลที่อยู่ในอุปกรณ์เคลื่อนที่ เช่น โทรศัพท์มือถือและแท็บเล็ต ให้เป็นระเบียบ ปลอดภัย สามารถจัดเก็บ สำรองข้อมูล และเรียกใช้งานได้อย่างสะดวก</p>
+          <p class="concept-label">แนวคิดที่ตรงกัน</p>
+          <div class="concepts">
+            <span class="chip">Mobile Data Management</span>
+            <span class="chip">Mobile Database &amp; Security</span>
+          </div>
+          <p class="define">การดูแลข้อมูลในโทรศัพท์และแท็บเล็ตให้เป็นระเบียบ ปลอดภัย จัดเก็บได้ สำรองได้ และเรียกใช้งานได้เมื่อต้องการ</p>
           <div class="meta-grid">
             <div>
               <h4>บทบาทหลัก</h4>
@@ -201,22 +223,23 @@
         <article class="card card--list tilt" data-tilt>
           <h3>ลักษณะการจัดการข้อมูล</h3>
           <ol class="steps">
-            <li>จัดเก็บและจัดหมวดหมู่ข้อมูล</li>
-            <li>สำรองข้อมูลเพื่อป้องกันการสูญหาย</li>
-            <li>ป้องกันข้อมูลด้วยรหัสผ่านหรือระบบสแกนลายนิ้วมือ</li>
-            <li>ซิงก์ข้อมูลระหว่างอุปกรณ์</li>
+            <li>จัดเก็บข้อมูลในเครื่อง เช่น SQLite และ Local Storage</li>
+            <li>ซิงก์ข้อมูลกับคลาวด์ และสำรองข้อมูลเพื่อกันการสูญหาย</li>
+            <li>เข้ารหัสข้อมูล พร้อมรหัสผ่านหรือสแกนลายนิ้วมือ</li>
+            <li>ตั้งสิทธิ์การเข้าถึง และจัดระเบียบไฟล์กับแคช</li>
             <li>ลบหรือกู้คืนข้อมูลเมื่อจำเป็น</li>
           </ol>
         </article>
 
         <article class="card card--examples tilt" data-tilt>
-          <h3>ตัวอย่างโปรแกรม</h3>
+          <h3>ผลที่ต้องการ</h3>
           <ul class="ex">
-            <li>Google Drive</li>
-            <li>iCloud</li>
-            <li>Google Photos</li>
-            <li>OneDrive</li>
+            <li>ข้อมูลเป็นระเบียบและเรียกใช้ได้ทันที</li>
+            <li>แอปทำงานลื่นไหล</li>
+            <li>ข้อมูลไม่สูญหาย</li>
+            <li>ปลอดภัยเมื่อเครื่องหายหรือถูกโจมตี</li>
           </ul>
+          <p class="also">ตัวอย่างโปรแกรม · Google Drive · iCloud · Google Photos · OneDrive</p>
         </article>
       </div>
     </section>
@@ -236,6 +259,7 @@
               <div>
                 <span class="compare__n">01</span>
                 <h3>โปรแกรมประยุกต์ชนิดกระจาย</h3>
+                <p class="topic-sum__concept">Distributed System · Client–Server</p>
               </div>
             </div>
             <div class="topic-sum__block">
@@ -254,6 +278,7 @@
               <div>
                 <span class="compare__n">02</span>
                 <h3>โปรแกรมตัวกลางเชื่อมต่อ</h3>
+                <p class="topic-sum__concept">API · Middleware · โปรโตคอล</p>
               </div>
             </div>
             <div class="topic-sum__block">
@@ -272,6 +297,7 @@
               <div>
                 <span class="compare__n">03</span>
                 <h3>การจัดการข้อมูลบนอุปกรณ์เคลื่อนที่</h3>
+                <p class="topic-sum__concept">Mobile Data · Database &amp; Security</p>
               </div>
             </div>
             <div class="topic-sum__block">
